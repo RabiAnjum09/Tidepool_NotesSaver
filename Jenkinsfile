@@ -1,4 +1,3 @@
-
 pipeline {
     agent any
 
@@ -23,13 +22,11 @@ pipeline {
                     set -e
 
                     cp -a backend/server.js backend/package.json backend/package-lock.json /home/ubuntu/tidepool/backend/
-
                     cp -a frontend/. /home/ubuntu/tidepool/frontend/
 
                     sudo /usr/bin/systemctl restart tidepool
 
                     sleep 3
-
                     curl --fail http://127.0.0.1:3000
                 '''
             }
@@ -85,9 +82,12 @@ Jenkins build: ${env.BUILD_URL}
 
 Regards,
 Tidepool DevOps Pipeline
-"""                    catch (err) {
+"""
+                        )
+                    } catch (err) {
                         echo "Email notification could not be sent: ${err}"
                     }
+                }
             }
         }
     }
