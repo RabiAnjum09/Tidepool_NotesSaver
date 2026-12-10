@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Your notes | Tidepool</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body data-page="dashboard">
+<header class="site-header"><div class="container"><a class="brand" href="dashboard.html"><span class="brand-mark"></span>Tidepool</a><nav class="nav"><button class="btn btn-ghost" id="logout" type="button">Log out</button></nav></div></header>
+<main class="container dash">
+<div class="dash-head"><div><h2 id="greeting">Your notes</h2><p id="meta"></p></div></div>
+<div class="dash-grid">
+<div class="card"><h2>New note</h2>
+<div class="alert error" id="alert" role="alert"></div>
+<form id="note-form" novalidate>
+<div class="field"><label for="title">Title</label><input id="title" maxlength="120" required></div>
+<div class="field"><label for="body">Note</label><textarea id="body"></textarea></div>
+<button class="btn btn-block" type="submit">Save note</button>
+</form></div>
+<section class="notes" id="notes" aria-live="polite"></section>
+</div></main>
+<footer><div class="container">&copy; 2026 Tidepool. Your notes, kept private.</div></footer>
+<script src="js/app.js"></script></body></html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sign up | Tidepool</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body data-page="signup">
+<header class="site-header"><div class="container"><a class="brand" href="index.html"><span class="brand-mark"></span>Tidepool</a><nav class="nav" id="nav"><a class="link" href="login.html">Log in</a><a class="btn" href="signup.html">Sign up</a></nav></div></header>
+<main class="auth-wrap"><div class="card">
+<h1>Create your account</h1><p class="sub">It takes less than a minute.</p>
+<div class="alert error" id="alert" role="alert"></div>
+<form id="signup-form" novalidate>
+<div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+<div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="password">Password (8+ characters)</label><input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required></div>
+<div class="field"><label for="confirm">Confirm password</label><input id="confirm" name="confirm" type="password" autocomplete="new-password" required></div>
+<button class="btn btn-block" type="submit">Create account</button>
+</form>
+<p class="switch">Already registered? <a href="login.html">Log in</a></p>
+</div></main>
+<footer><div class="container">&copy; 2026 Tidepool. Your notes, kept private.</div></footer>
+<script src="js/app.js"></script></body></html>
