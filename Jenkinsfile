@@ -85,13 +85,9 @@ Jenkins build: ${env.BUILD_URL}
 
 Regards,
 Tidepool DevOps Pipeline
-""",
-                            attachLog: true
-                        )
-                    } catch (err) {
+"""                    catch (err) {
                         echo "Email notification could not be sent: ${err}"
                     }
-                }
             }
         }
     }
